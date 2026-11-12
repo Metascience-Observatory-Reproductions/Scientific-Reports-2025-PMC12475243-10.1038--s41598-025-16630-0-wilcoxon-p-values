@@ -1,0 +1,13 @@
+block,finding,index,location,cell_text,published,tolerance,rule,fit_tolerance,claimed,note
+F1B1,rng_t12_numpy_legacy_42,0,"Table 12, row 7, column 14",3.13E−01,3.13,0.0050000000050000005,round,0.07500000007500002,1,
+F1B1,rng_t12_numpy_legacy_42,1,"Table 12, row 8, column 14",5.42E−06,5.42,0.0050000000050000005,round,0.07500000007500002,1,
+F1B1,rng_t12_numpy_legacy_42,2,"Table 12, row 9, column 14",7.13E−06,7.13,0.0050000000050000005,round,0.07500000007500002,1,
+F1B1,rng_t12_numpy_legacy_42,3,"Table 12, row 10, column 14",8.50E−06,8.5,0.05000000005000001,round,0.07500000007500002,1,
+F1B1,rng_t12_numpy_legacy_42,4,"Table 12, row 11, column 14",4.06E−01,4.06,0.0050000000050000005,round,0.07500000007500002,1,
+F1B1,rng_t12_numpy_legacy_42,5,"Table 12, row 12, column 14",1.92E−01,1.92,0.0050000000050000005,round,0.07500000007500002,1,
+F1B1,rng_t12_numpy_legacy_42,6,"Table 12, row 13, column 14",1.02E−05,1.02,0.0050000000050000005,round,0.07500000007500002,0,left out by the screen's fit
+F1B1,rng_t12_numpy_legacy_42,7,"Table 12, row 14, column 14",4.84E−06,4.84,0.0050000000050000005,round,0.07500000007500002,1,
+F1B1,rng_t12_numpy_legacy_42,8,"Table 12, row 15, column 14",9.74E−06,9.74,0.0050000000050000005,round,0.07500000007500002,1,
+F1B1,rng_t12_numpy_legacy_42,9,"Table 12, row 16, column 14",2.59E−06,2.59,0.0050000000050000005,round,0.07500000007500002,1,
+F1B1,rng_t12_numpy_legacy_42,10,"Table 12, row 17, column 14",8.06E−06,8.06,0.0050000000050000005,round,0.07500000007500002,1,
+F1B1,rng_t12_numpy_legacy_42,11,"Table 12, row 18, column 14",8.92E−06,8.92,0.0050000000050000005,round,0.07500000007500002,1,
